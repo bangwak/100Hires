@@ -20,6 +20,4 @@
 | Too many Claude Code extension  | Pick the top one | Pick the original publisher of Claude Code `Anthropic` |
 | `codex` can't login via Website | Input a lot of Phone Number for the verification | Already have a Codex Account |
 | User not familiar with the application | Research from trusted references (website, friends ,etc) | Learning a new knowledge for a better future |
-
-## Repository link
-https://github.com/bangwak/100Hires
+| Install gh from winget through cursor terminal, but powershell doesnt automatically recognize it | Try different terminal shell e.g powershell, cmdline, & git bash | Reopen Cursor App |
